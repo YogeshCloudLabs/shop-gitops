@@ -1,0 +1,8 @@
+name: order
+port: 3003
+image:
+  repository: <aws-account-id>.dkr.ecr.ap-south-1.amazonaws.com/shop/order
+  tag: latest
+env:
+  USER_URL: http://user:3001
+  PRODUCT_URL: http://product:3002

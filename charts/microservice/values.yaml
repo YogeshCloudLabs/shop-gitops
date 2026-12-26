@@ -1,0 +1,10 @@
+name: app
+replicaCount: 2
+image:
+  repository: ""
+  tag: latest
+port: 3000
+env: {}
+resources:
+  requests: { cpu: 50m, memory: 64Mi }
+  limits: { cpu: 250m, memory: 128Mi }

@@ -1,0 +1,5 @@
+apiVersion: v2
+name: microservice
+description: Generic chart used by the user, product and order services
+version: 0.1.0
+appVersion: "1.0.0"

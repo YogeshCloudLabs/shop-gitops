@@ -1,0 +1,5 @@
+name: product
+port: 3002
+image:
+  repository: <aws-account-id>.dkr.ecr.ap-south-1.amazonaws.com/shop/product
+  tag: latest
