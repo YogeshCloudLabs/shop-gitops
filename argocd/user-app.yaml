@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<your-username>/shop-gitops.git
+    repoURL: https://github.com/YogeshCloudLabs/shop-gitops.git
     targetRevision: main
     path: charts/microservice
     helm:

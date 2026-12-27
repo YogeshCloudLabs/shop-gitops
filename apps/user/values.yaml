@@ -1,5 +1,5 @@
 name: user
 port: 3001
 image:
-  repository: <aws-account-id>.dkr.ecr.ap-south-1.amazonaws.com/shop/user
+  repository: 240704557174.dkr.ecr.ap-south-1.amazonaws.com/shop/user
   tag: latest
