@@ -2,7 +2,7 @@ name: order
 port: 3003
 image:
   repository: 240704557174.dkr.ecr.ap-south-1.amazonaws.com/shop/order
-  tag: latest
+  tag: '5'
 env:
   USER_URL: http://user:3001
   PRODUCT_URL: http://product:3002

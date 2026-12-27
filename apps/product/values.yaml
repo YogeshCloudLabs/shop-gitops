@@ -2,4 +2,4 @@ name: product
 port: 3002
 image:
   repository: 240704557174.dkr.ecr.ap-south-1.amazonaws.com/shop/product
-  tag: latest
+  tag: '5'
